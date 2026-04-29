@@ -12,15 +12,21 @@ class PARADOX_API UParadoxMainMenuWidget : public UUserWidget
 protected:
 	virtual bool Initialize() override;
 
-	UPROPERTY(meta = (BindWidget))
+	UPROPERTY(meta = (BindWidgetOptional))
 	class UButton* BarlogulButton;
 
-	UPROPERTY(meta = (BindWidget))
+	UPROPERTY(meta = (BindWidgetOptional))
 	class UButton* UltimaStatieButton;
+
+	UPROPERTY(meta = (BindWidgetOptional))
+	class UButton* QuitButton;
 
 	UFUNCTION()
 	void OnBarlogulClicked();
 
 	UFUNCTION()
 	void OnUltimaStatieClicked();
+
+	UFUNCTION()
+	void OnQuitClicked();
 };
