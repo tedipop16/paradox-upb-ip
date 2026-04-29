@@ -4,7 +4,7 @@
 #include "Blueprint/UserWidget.h"
 #include "ParadoxMainMenuWidget.generated.h"
 
-UCLASS()
+UCLASS(Blueprintable)
 class PARADOX_API UParadoxMainMenuWidget : public UUserWidget
 {
 	GENERATED_BODY()

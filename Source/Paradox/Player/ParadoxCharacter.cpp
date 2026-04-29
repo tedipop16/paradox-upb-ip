@@ -31,6 +31,12 @@ void AParadoxCharacter::BeginPlay()
 			HUDWidget->AddToViewport();
 		}
 	}
+
+	if (APlayerController* PC = Cast<APlayerController>(GetController()))
+	{
+		PC->bShowMouseCursor = false;
+		PC->SetInputMode(FInputModeGameOnly());
+	}
 }
 
 void AParadoxCharacter::Tick(float DeltaTime)
